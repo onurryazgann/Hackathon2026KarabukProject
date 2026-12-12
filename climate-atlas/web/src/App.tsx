@@ -1,0 +1,16 @@
+import {useEffect,useState} from 'react';
+import ProvinceMap from './features/map/ProvinceMap';
+import CityPanel from './features/city/CityPanel';
+import AnalysisPanel from './features/analysis/AnalysisPanel';
+import SolutionsPanel from './features/solutions/SolutionsPanel';
+import {pilots,pilotFromProvince,type Seasonal} from './core/data';
+type Tab='harita'|'analiz'|'cozum';
+export default function App(){
+  const [selected,setSelected]=useState('İzmir');const[tab,setTab]=useState<Tab>('harita');const[data,setData]=useState<Seasonal|null>(null);
+  useEffect(()=>{fetch('/data/izmir_cp0_seasonal.json').then(r=>r.ok?r.json():Promise.reject(r.status)).then(setData).catch(()=>setData(null));},[]);
+  const activeData=selected==='İzmir'?data:null;
+  return <div className="app"><header className="topbar"><div className="brand"><div className="brand-icon">✳</div><div><strong>KentNefes</strong><span>ATLASI</span></div></div><nav aria-label="Ana menü"><button className={tab==='harita'?'active':''} onClick={()=>setTab('harita')}>Harita</button><button className={tab==='analiz'?'active':''} onClick={()=>setTab('analiz')}>YZ analizi</button><button className={tab==='cozum'?'active':''} onClick={()=>setTab('cozum')}>Çözümler</button></nav><div className="top-tag">GENÇLİK 2053 <i>✦</i></div></header>
+    <main><div className="intro"><div><div className="eyebrow green">TÜRKİYE · KENTSEL İKLİM UYUM ATLASI <span className="pulse"/></div><h1>Şehrin ısısını anla.<br/><em>Geleceğe nefes ol.</em></h1><p>Uydu verileriyle kentsel yüzeyleri incele, dikkat gerektiren alanları keşfet. Her ölçümün sınırını bil; çözümü veriye ve sahaya dayandır.</p></div><div className="phase"><span>01 / 04</span><strong>Veriyi gör.<br/>Doğru yorumla.</strong><div className="phase-line"><i/></div><small>CP1 · ÇALIŞAN HARİTA</small></div></div>
+    <div className="stage"><div className="map-column"><div className="section-head"><div><span className="eyebrow">01 / KEŞFET</span><h2>Türkiye'de bir il seç</h2></div><div className="legend"><span><i className="pilot"/>Pilot il</span><span><i className="pending"/>Analiz hazırlanıyor</span></div></div><ProvinceMap selected={selected} onSelect={p=>{setSelected(p);setTab('harita')}} seasonalReady={!!data}/><div className="city-pills"><span>PİLOT ŞEHİRLER</span>{pilots.map(p=><button key={p} className={selected===p?'chosen':''} onClick={()=>{setSelected(p);setTab('harita')}}>{p} <b>↗</b></button>)}</div><p className="map-note">81 il seçilebilir. Koyu açık tonlar ısı ölçümü değil, yalnızca veri durumudur. Kesikli alan İzmir pilot ölçüm sınırıdır.</p></div><aside className="side-column">{tab==='harita'?<CityPanel province={selected} data={activeData}/>:tab==='analiz'?<AnalysisPanel/>:<SolutionsPanel/>}<div className="side-foot"><span>GÖSTERGE DURUMU</span><div>Yüzey sıcaklığı <b>{selected==='İzmir'&&data?'ÖN ÖLÇÜM':'BEKLENİYOR'}</b></div><div>NDVI · yapılaşma · yağış <b>BEKLENİYOR</b></div></div></aside></div>
+    <footer><span>✳ KentNefes Atlası</span><p>Uydu yüzey sıcaklığı hava veya hissedilen sıcaklık değildir. Öneriler tahmini etki vaadi değildir.</p><a href="https://github.com/wmgeolab/geoBoundaries" target="_blank" rel="noreferrer">Sınır kaynağı ↗</a></footer></main></div>;
+}

@@ -2,7 +2,7 @@
 
 Gençlik 2053 Hackathonu için takım çalışma alanı.
 
-> Yarışmanın konusu ve izin verilen ön hazırlık kapsamı netleşince uygulama kodu eklenecek. Bu depoda şimdilik yalnızca geliştirme ortamı ve ekip çalışma kuralları bulunur.
+**KentNefes Atlası** projesinin çalışan CP1 haritası, doğrulanmış CP0 ön verisi, işleme kodu ve yöntem belgeleri [climate-atlas/](climate-atlas/README.md) klasöründedir. YZ modeli ve diğer pilot şehirlerin ölçümleri sonraki checkpointlerde hazırlanacaktır.
 
 ## İlk kurulum (Windows / PowerShell)
 

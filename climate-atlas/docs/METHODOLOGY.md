@@ -1,0 +1,9 @@
+# Yöntem ve üretim kapısı
+
+CP0 sabit pilot sınırı ve 2000/2024 yaz penceresi ön hesabı: [CP0.md](CP0.md). Gelecek üretim: dört şehrin sabit WGS84 pilot poligonu; iki yılda aynı mevsim ve aynı kompozit günleri. LST için Terra 8 günlük kompozitleri, MOD13Q1 için 16 günlük kompozitleri ayır; QA ve bulut bayraklarını hücre düzeyinde süz. Her dönemde en az üç gözlem; aynı mekânsal ızgara ve iki dönemde ortak hücre maskesi. Geçerli hücre sayısı ve kaplama yüzdesi eşik altında ise sayı gösterme. CP0'daki 1 Haziran–27 Ağustos 88 günlük pencere ürünün 8 günlük takvimi nedeniyle yazın son dört gününü dışlar; her iki yıl artık yıldır.
+
+GHSL 5 yıllık dönem etiketleri uydu yaz ölçümleriyle özdeş tarih gibi sunulmayacak. CHIRPS yıllık toplamları ayrı gösterge; yağmur suyu senaryosu `mm × m² × akış katsayısı / 1000` ile m³ olur ve depo kapasitesiyle sınırlanır. Bu bir senaryodur, garanti veya su kıtlığı ölçümü değildir.
+
+YZ: şehir ortalamalarından değil, pilotların çok sayıdaki ortak ızgara hücresinden LST, NDVI ve GHSL yapılaşma özellikleri çıkar. Geçersiz hücreleri at, özellikleri yalnız eğitim kümesinden ölçekle, KMeans için k seçimini ve küme kararlılığını raporla. Her tipin prototipini, hücre sayısını, dağılımını ve örnek yerlerini göster. Öneri kuralı (ör. yüksek yüzey sıcaklığı + düşük NDVI → gölge/yeşillendirme değerlendirmesi) model sonucundan ayrı açıklanır. Nedensel derece düşüşü iddiası yoktur.
+
+**Yön bağımsız araştırma:** Tarihsel ısı farkı bir sonuçtur, ürünün başarı koşulu değildir. Önce aynı hücreleri ve minimum geçerli gözlem eşiğini sabitle; ardından tek yıllık yazları birkaç yıllık yaz pencereleriyle karşılaştır. Şehir içi güncel sıcaklık/NDVI/yapılaşma birlikteliği öncelik taramasıdır, nedensellik testi değildir. Farkın işareti veya güvenilirliği değiştiğinde veriyi saklama; belirsizse değişim iddiasını kaldır.

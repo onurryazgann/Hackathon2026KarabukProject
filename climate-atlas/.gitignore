@@ -1,0 +1,6 @@
+data/raw/*
+!data/raw/.gitkeep
+web/node_modules/
+web/dist/
+__pycache__/
+*.pyc

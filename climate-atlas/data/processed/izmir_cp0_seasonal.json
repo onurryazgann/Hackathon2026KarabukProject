@@ -1,0 +1,271 @@
+{
+  "status": "preliminary_seasonal_area_summary_not_matched_cells",
+  "city": "İzmir",
+  "pilot_area": {
+    "type": "fixed_rectangle_wgs84",
+    "coordinates": [
+      [
+        [
+          26.99,
+          38.36
+        ],
+        [
+          27.21,
+          38.36
+        ],
+        [
+          27.21,
+          38.5
+        ],
+        [
+          26.99,
+          38.5
+        ],
+        [
+          26.99,
+          38.36
+        ]
+      ]
+    ],
+    "candidate_pixels_per_scene": 570
+  },
+  "source": "Microsoft Planetary Computer MODIS Terra MOD11A2.061",
+  "asset": "LST_Day_1km",
+  "quality_asset": "QC_Day",
+  "spatial_resolution_m": 1000,
+  "unit": "°C",
+  "period": "01 Haziran–27 Ağustos (iki artık yıl); 11 adet 8 günlük kompozit, 88 gün. 28–31 Ağustos dahil değil.",
+  "quality_rule": "QC_Day % 4 < 2 ve QC_Day < 128 (LST üretildi; hata bayrağı <=2 K). Uygunsuz sonuç sıfıra dönüştürülür; histogram [0,1,10000,20000] ilk dilimindeki sıfırlar paydadan çıkarılır.",
+  "method": "Her sahne için sabit poligon zonal statistics; tüm geçerli sahne-hücre ham değer toplamı / tüm geçerli sahne-hücre sayısı * 0.02 - 273.15. Eşleşmiş hücreli mevsim farkı değildir.",
+  "rows": [
+    {
+      "year": 2000,
+      "start": "2000-08-20",
+      "end": "2000-08-27",
+      "item": "MOD11A2.A2000233.h20v05.061.2020056003926",
+      "raw_sum": 4019332,
+      "valid_observations": 257,
+      "excluded_zero": 0
+    },
+    {
+      "year": 2000,
+      "start": "2000-08-12",
+      "end": "2000-08-19",
+      "item": "MOD11A2.A2000225.h20v05.061.2020055184158",
+      "raw_sum": 3947415,
+      "valid_observations": 250,
+      "excluded_zero": 0
+    },
+    {
+      "year": 2000,
+      "start": "2000-08-04",
+      "end": "2000-08-11",
+      "item": "MOD11A2.A2000217.h20v05.061.2020055170452",
+      "raw_sum": 3633827,
+      "valid_observations": 231,
+      "excluded_zero": 0
+    },
+    {
+      "year": 2000,
+      "start": "2000-07-27",
+      "end": "2000-08-03",
+      "item": "MOD11A2.A2000209.h20v05.061.2020052011906",
+      "raw_sum": 3976937,
+      "valid_observations": 252,
+      "excluded_zero": 0
+    },
+    {
+      "year": 2000,
+      "start": "2000-07-19",
+      "end": "2000-07-26",
+      "item": "MOD11A2.A2000201.h20v05.061.2020051195821",
+      "raw_sum": 4026752,
+      "valid_observations": 257,
+      "excluded_zero": 0
+    },
+    {
+      "year": 2000,
+      "start": "2000-07-11",
+      "end": "2000-07-18",
+      "item": "MOD11A2.A2000193.h20v05.061.2020051195041",
+      "raw_sum": 4238006,
+      "valid_observations": 269,
+      "excluded_zero": 0
+    },
+    {
+      "year": 2000,
+      "start": "2000-07-03",
+      "end": "2000-07-10",
+      "item": "MOD11A2.A2000185.h20v05.061.2020051194206",
+      "raw_sum": 4383311,
+      "valid_observations": 277,
+      "excluded_zero": 0
+    },
+    {
+      "year": 2000,
+      "start": "2000-06-25",
+      "end": "2000-07-02",
+      "item": "MOD11A2.A2000177.h20v05.061.2020051193325",
+      "raw_sum": 3816123,
+      "valid_observations": 243,
+      "excluded_zero": 0
+    },
+    {
+      "year": 2000,
+      "start": "2000-06-17",
+      "end": "2000-06-24",
+      "item": "MOD11A2.A2000169.h20v05.061.2020051192457",
+      "raw_sum": 4420607,
+      "valid_observations": 284,
+      "excluded_zero": 0
+    },
+    {
+      "year": 2000,
+      "start": "2000-06-09",
+      "end": "2000-06-16",
+      "item": "MOD11A2.A2000161.h20v05.061.2020051191612",
+      "raw_sum": 4305652,
+      "valid_observations": 274,
+      "excluded_zero": 0
+    },
+    {
+      "year": 2000,
+      "start": "2000-06-01",
+      "end": "2000-06-08",
+      "item": "MOD11A2.A2000153.h20v05.061.2020051190818",
+      "raw_sum": 5284605,
+      "valid_observations": 342,
+      "excluded_zero": 11
+    },
+    {
+      "year": 2024,
+      "start": "2024-08-20",
+      "end": "2024-08-27",
+      "item": "MOD11A2.A2024233.h20v05.061.2024247160333",
+      "raw_sum": 4007150,
+      "valid_observations": 258,
+      "excluded_zero": 0
+    },
+    {
+      "year": 2024,
+      "start": "2024-08-12",
+      "end": "2024-08-19",
+      "item": "MOD11A2.A2024225.h20v05.061.2024240011857",
+      "raw_sum": 4075690,
+      "valid_observations": 261,
+      "excluded_zero": 0
+    },
+    {
+      "year": 2024,
+      "start": "2024-08-04",
+      "end": "2024-08-11",
+      "item": "MOD11A2.A2024217.h20v05.061.2024228064355",
+      "raw_sum": 4007891,
+      "valid_observations": 257,
+      "excluded_zero": 0
+    },
+    {
+      "year": 2024,
+      "start": "2024-07-27",
+      "end": "2024-08-03",
+      "item": "MOD11A2.A2024209.h20v05.061.2024222024656",
+      "raw_sum": 3956182,
+      "valid_observations": 253,
+      "excluded_zero": 0
+    },
+    {
+      "year": 2024,
+      "start": "2024-07-19",
+      "end": "2024-07-26",
+      "item": "MOD11A2.A2024201.h20v05.061.2024211133510",
+      "raw_sum": 4062182,
+      "valid_observations": 260,
+      "excluded_zero": 0
+    },
+    {
+      "year": 2024,
+      "start": "2024-07-11",
+      "end": "2024-07-18",
+      "item": "MOD11A2.A2024193.h20v05.061.2024202041714",
+      "raw_sum": 4369874,
+      "valid_observations": 280,
+      "excluded_zero": 0
+    },
+    {
+      "year": 2024,
+      "start": "2024-07-03",
+      "end": "2024-07-10",
+      "item": "MOD11A2.A2024185.h20v05.061.2024195061312",
+      "raw_sum": 3938206,
+      "valid_observations": 252,
+      "excluded_zero": 0
+    },
+    {
+      "year": 2024,
+      "start": "2024-06-25",
+      "end": "2024-07-02",
+      "item": "MOD11A2.A2024177.h20v05.061.2024186041300",
+      "raw_sum": 4797177,
+      "valid_observations": 309,
+      "excluded_zero": 0
+    },
+    {
+      "year": 2024,
+      "start": "2024-06-17",
+      "end": "2024-06-24",
+      "item": "MOD11A2.A2024169.h20v05.061.2024181130815",
+      "raw_sum": 3943827,
+      "valid_observations": 252,
+      "excluded_zero": 0
+    },
+    {
+      "year": 2024,
+      "start": "2024-06-09",
+      "end": "2024-06-16",
+      "item": "MOD11A2.A2024161.h20v05.061.2024175161610",
+      "raw_sum": 4864779,
+      "valid_observations": 312,
+      "excluded_zero": 0
+    },
+    {
+      "year": 2024,
+      "start": "2024-06-01",
+      "end": "2024-06-08",
+      "item": "MOD11A2.A2024153.h20v05.061.2024162202944",
+      "raw_sum": 4142429,
+      "valid_observations": 266,
+      "excluded_zero": 0
+    }
+  ],
+  "summary": [
+    {
+      "year": 2000,
+      "composites": 11,
+      "raw_sum": 46052567,
+      "valid_observations": 2936,
+      "mean_surface_celsius": 40.559584468664866
+    },
+    {
+      "year": 2024,
+      "composites": 11,
+      "raw_sum": 46165387,
+      "valid_observations": 2960,
+      "mean_surface_celsius": 38.77829054054058
+    }
+  ],
+  "difference_celsius": -1.7812939281242848,
+  "timing": {
+    "browser_total_22_requests_ms": 61023,
+    "sum_request_to_result_ms": {
+      "2000": 28652,
+      "2024": 30882
+    },
+    "scope": "STAC araması, manuel hazırlık ve yerel yeniden çalışma dahil değil"
+  },
+  "limitations": [
+    "Yıllara göre ve sahneler arasında geçerli hücre maskesi farklı; yağış/bulut koşulları seçilim yaratabilir.",
+    "MOD11A2 8 günlük ortalamadır; geçerli gün sayısı ve açık gökyüzü ağırlığı denetlenmedi.",
+    "2024-2000 farkı nedensel kentleşme etkisi veya hava sıcaklığı değildir.",
+    "NDVI, yapılaşma ve yıllık yağış bu JSON içinde yoktur."
+  ]
+}
