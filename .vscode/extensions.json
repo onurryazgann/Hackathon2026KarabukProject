@@ -1,0 +1,15 @@
+{
+  "recommendations": [
+    "openai.chatgpt",
+    "eamodio.gitlens",
+    "esbenp.prettier-vscode",
+    "dbaeumer.vscode-eslint",
+    "usernamehw.errorlens",
+    "ms-vsliveshare.vsliveshare",
+    "rangav.vscode-thunder-client",
+    "bradlc.vscode-tailwindcss",
+    "ms-python.python",
+    "ms-python.vscode-pylance",
+    "github.vscode-pull-request-github"
+  ]
+}
